@@ -8,8 +8,7 @@
 2. [[Problème et solution|Singleton-Probleme-Solution]]
 3. [[Structure|Singleton-Structure]]
 4. [[Pseudo-code|Singleton-Pseudo-code]]
-5. [[Implémentation Java|Singleton-Implementation]]
-6. [[Avantages, limites et cas d'utilisation|Singleton-Avantages-Limites]]
+5. [[Implémentation Java|Singleton-Implementation-Java]]
 
 ## Analogie avec le monde réel
 
