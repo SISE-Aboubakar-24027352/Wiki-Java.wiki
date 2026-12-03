@@ -1,6 +1,6 @@
 # Singleton — Pseudo-code
 
-[← Structure](Singleton-Structure) | [Accueil](Singleton-Home) | [Suivant: Implémentation Java](Singleton-Implementation)
+[← Structure](Singleton-Structure) | [Accueil](Singleton-Home) | [Suivant: Implémentation Java →](Singleton-Implementation)
 
 L'exemple ci-dessous reprend le cas d'une classe `Database` qui représente une connexion à une base de données.
 
@@ -48,4 +48,4 @@ Cette version simple convient à un programme qui n'utilise pas plusieurs thread
 
 ---
 
-[← Structure](Singleton-Structure) | [Suivant: Implémentation Java](Singleton-Implementation)
+[← Structure](Singleton-Structure) | [Suivant: Implémentation Java →](Singleton-Implementation)
