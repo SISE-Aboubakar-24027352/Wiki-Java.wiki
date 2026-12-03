@@ -10,6 +10,6 @@
 
 ### Singleton
 - [[Accueil Singleton|Singleton-Home]]
-- [[Intention|Singleton-Intention]]
+- [[Analogie|Singleton-Intention]]
 - [[Structure|Singleton-Structure]]
 - [[Implémentation|Singleton-Implementation]]
