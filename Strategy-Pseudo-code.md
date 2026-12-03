@@ -1,6 +1,6 @@
 # Strategy — Pseudo-code
 
-[← Précédent](Strategy-Structure) | [Accueil du wiki](Home)
+[← Précédent](Strategy-Structure) | [Accueil du wiki](Home) | [Suivant : Implementation Java →](Strategy-Implementation-Java)
 
 Dans cet exemple, le contexte utilise plusieurs stratégies pour lancer différentes opérations arithmétiques.
 
