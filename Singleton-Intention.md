@@ -1,4 +1,4 @@
-# Singleton — Intention
+# Singleton — Analogie
 
 [← Accueil Singleton](Singleton-Home) | [Accueil du wiki](Home) | [Suivant: Problème et solution →](Singleton-Probleme-Solution)
 
