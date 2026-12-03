@@ -85,4 +85,4 @@ class ExampleApplication is
 
 ---
 
-[← Précédent](Strategy-Structure) | [Accueil du wiki](Home) | [Suivant : Implementation Java →](Implementation-Java)
+[← Précédent](Strategy-Structure) | [Accueil du wiki](Home) | [Suivant : Implementation Java →](Strategy-Implementation-Java)
