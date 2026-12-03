@@ -53,7 +53,7 @@ Imaginez que vous devez vous rendre à l’aéroport. Vous pouvez prendre le bus
 #  Pseudo-code
 Dans cet exemple, le contexte utilise plusieurs **Stratégies** pour lancer diverses opérations arithmétiques.
 
-```
+```java
 // L’interface stratégie déclare les traitements communs à
 // toutes les versions supportées de l’algorithme. Le contexte
 // utilise cette interface pour appeler l’algorithme défini par
