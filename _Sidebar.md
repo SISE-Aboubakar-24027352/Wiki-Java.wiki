@@ -14,4 +14,4 @@
 - [[Problème et solution|Singleton-Probleme-Solution]]
 - [[Structure|Singleton-Structure]]
 - [[Pseudo-code|Singleton-Pseudo-code]]
-- [[Implémentation|Singleton-Implementation]]
+- [[Implémentation Java|Singleton-Implementation-Java]]
