@@ -11,7 +11,7 @@ Il est notamment utile lorsqu'un objet contrôle une ressource partagée, comme 
 
 Le code client peut demander l'objet à plusieurs reprises sans créer de nouvelles instances : chaque appel récupère le même objet.
 
-[Exemple d'un singleton](https://refactoring.guru/images/patterns/content/singleton/singleton-2x.png)
+![Exemple d'un singleton](https://refactoring.guru/images/patterns/content/singleton/singleton-2x.png)
 
 ---
 
