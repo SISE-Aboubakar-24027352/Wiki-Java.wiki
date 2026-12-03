@@ -12,4 +12,4 @@
 
 ---
 
-[Accueil du wiki](Home) | [Suivant: Analogie](Strategy-Intention)
+[Accueil du wiki](Home) | [Suivant: Analogie →](Strategy-Intention)
