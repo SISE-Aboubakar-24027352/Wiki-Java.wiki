@@ -1,6 +1,6 @@
 # Strategy — Structure
 
-[← Précédent](Strategy-Probleme-Solution) | [Accueil du wiki] (Home) | [Suivant : Pseudo-code →](Strategy-Pseudo-code)
+[← Précédent](Strategy-Probleme-Solution) | [Accueil du wiki](Home) | [Suivant : Pseudo-code →](Strategy-Pseudo-code)
 
 ## Diagramme de structure
 
