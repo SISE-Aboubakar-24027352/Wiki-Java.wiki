@@ -1,6 +1,6 @@
 # Singleton — Structure
 
-[← Problème et solution](Singleton-Probleme-Solution) | [Accueil](Singleton-Home) | [Suivant: Pseudo-code ](Singleton-Pseudo-code)
+[← Problème et solution](Singleton-Probleme-Solution) | [Accueil](Singleton-Home) | [Suivant: Pseudo-code →](Singleton-Pseudo-code)
 
 ## Diagramme de classes
 
@@ -37,4 +37,4 @@ Le constructeur privé empêche la création directe d'instances depuis l'extér
 
 ---
 
-[← Problème et solution](Singleton-Probleme-Solution) | [Suivant: Pseudo-code ](Singleton-Pseudo-code)
+[← Problème et solution](Singleton-Probleme-Solution) | [Suivant: Pseudo-code →](Singleton-Pseudo-code)
