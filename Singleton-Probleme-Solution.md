@@ -1,6 +1,6 @@
 # Singleton — Problème et solution
 
-[← Intention](Singleton-Intention) | [Accueil](Singleton-Home)
+[← Intention](Singleton-Intention) | [Accueil](Singleton-Home) | [Suivant: Structure →](Singleton-Structure)
 
 ## 1. Le problème
 
@@ -49,4 +49,4 @@ sequenceDiagram
 
 ---
 
-[← Intention](Singleton-Intention) | [[Structure|Singleton-Structure]]
+[← Intention](Singleton-Intention) | [Suivant: Structure →](Singleton-Structure)
