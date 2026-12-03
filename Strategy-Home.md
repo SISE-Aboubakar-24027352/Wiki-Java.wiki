@@ -4,7 +4,7 @@
 
 ## Contenu
 
-1. [[Intention|Strategy-Intention]]
+1. [[Analogie|Strategy-Intention]]
 2. [[Problème et solution|Strategy-Probleme-Solution]]
 3. [[Structure|Strategy-Structure]]
 4. [[Pseudo-code|Strategy-Pseudo-code]]
