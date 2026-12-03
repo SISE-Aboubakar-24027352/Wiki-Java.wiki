@@ -1,10 +1,6 @@
-# Strategy — Intention
+# Strategy —  Analogie
 
 [← Accueil Strategy](Strategy-Home) | [Accueil du wiki](Home) | [Suivant : Problème et solution →](Strategy-Probleme-Solution)
-
-**Stratégie** est un patron de conception comportemental qui permet de définir une famille d’algorithmes, de les mettre dans des classes séparées et de rendre leurs objets interchangeables.
-
-## Analogie
 
 Imaginez que vous devez vous rendre à l’aéroport. Vous pouvez prendre le bus, appeler un taxi ou enfourcher votre vélo. Ce sont vos stratégies de transport.
 
