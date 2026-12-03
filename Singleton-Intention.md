@@ -1,6 +1,6 @@
 # Singleton — Intention
 
-[← Accueil Singleton](Singleton-Home) | [Accueil du wiki](Home) | [Suivant: Problème et solution](Singleton-Probleme-Solution)
+[← Accueil Singleton](Singleton-Home) | [Accueil du wiki](Home) | [Suivant: Problème et solution →](Singleton-Probleme-Solution)
 
 Le **Singleton** est un patron de conception de création. Son objectif est double :
 
@@ -13,4 +13,4 @@ Le code client peut demander l'objet à plusieurs reprises sans créer de nouvel
 
 ---
 
-[← Accueil Singleton](Singleton-Home) | [Suivant: Problème et solution](Singleton-Probleme-Solution)
+[← Accueil Singleton](Singleton-Home) | [Suivant: Problème et solution →](Singleton-Probleme-Solution)
