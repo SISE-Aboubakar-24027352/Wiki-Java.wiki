@@ -4,7 +4,7 @@
 
 ## Contenu
 
-1. [[Intention|Singleton-Intention]]
+1. [[Analogie|Singleton-Intention]]
 2. [[Problème et solution|Singleton-Probleme-Solution]]
 3. [[Structure|Singleton-Structure]]
 4. [[Pseudo-code|Singleton-Pseudo-code]]
