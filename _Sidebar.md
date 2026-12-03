@@ -2,7 +2,7 @@
 
 ### Strategy
 - [[Accueil Strategy|Strategy-Home]]
-- [[Intention|Strategy-Intention]]
+- [[Analogie|Strategy-Intention]]
 - [[Problème et solution|Strategy-Probleme-Solution]]
 - [[Structure|Strategy-Structure]]
 - [[Pseudo-code|Strategy-Pseudo-code]]
