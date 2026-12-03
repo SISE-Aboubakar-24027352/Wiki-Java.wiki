@@ -11,5 +11,6 @@
 ### Singleton
 - [[Accueil Singleton|Singleton-Home]]
 - [[Analogie|Singleton-Intention]]
+- [[Problème et solution|Singleton-Probleme-Solution]]
 - [[Structure|Singleton-Structure]]
 - [[Implémentation|Singleton-Implementation]]
