@@ -25,3 +25,6 @@ La section Singleton est réservée au contenu de sa source documentaire. Le fic
 - [[Implémentation Java|Singleton-Implementation-Java]]
 
 Utilise la barre latérale `_Sidebar` pour naviguer entre les deux parties.
+
+### Source 
+https://refactoring.guru/fr/
